@@ -1,0 +1,19 @@
+/* .credit-image{
+    background-image: url(../Images/person-with-credit-card2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+} */
+
+.cresit-ul{
+    display: flex;
+    justify-content: center;
+}
+
+.cresit-ul> .credit-list>.credit-image{
+    height: 300px;
+    width: 300px;
+}
+.credit-list{
+    list-style: none;
+}

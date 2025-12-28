@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <title>Open you Account</title>
+
+    <link rel="stylesheet" href="./css/content.css">
+
+    <style>
+            table {
+        border-collapse: collapse; 
+        border: none; 
+       
+    }
+    td, th {
+        border: none; 
+        padding: 8px; 
+        height: auto;
+    }
+
+      button {
+        margin-top: 15px;
+        padding: 10px 15px;
+        width: 100%;
+        background: #064c96;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #0056b3;
+    }
+
+
+    </style>
+</head>
+<body>
+    <div class="commondiv">
+    <div class="openaccform">
+    <h1 style="display: flex; justify-content: center;">Open An Account</h1></div>
+     
+
+
+
+
+
+
+    
+
+    <div class="row">
+        <div class="col-sm-8">
+    <div style="display: flex; justify-content: center; padding: 2rem; border: 0px;">
+        <div class="forms"><form action=""></form>
+      <table  >
+        <tr class="formintable">
+            <td ><label for="date">Date</label></td>
+            <td><input type="date" placeholder="Enter Date" required></td>
+        </tr>
+
+        <tr class="formintable">
+            <td><label for="fullname">Full Name</label></td>
+            <td><input type="text" placeholder="Enter your Name" required></td>
+        </tr>
+
+        <tr class="formintable">
+            <td><label for="acc">Account Number</label></td>
+            <td><input type="text" placeholder="Enter Account Number" required></td>
+        </tr>
+
+        <tr class="formintable">
+            <td><label for="acct">Type of Account</label></td>
+            <td>
+                <select name="acct" id="acct">
+                    <option value="Saving Account">Saving Account</option>
+                    <option value="Business Account">Business Account</option>
+                    <option value="Loan Account">Loan Account</option>
+                    <option value="Salary Account">Salary Account</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr class="formintable">
+            <td><label for="reason">Reason to Open Account</label></td>
+            <td><textarea name="reason" id="reason"></textarea></td>
+        </tr>
+       
+    </table>
+     <button type="submit">Submit</button>
+</form></div>
+    </div>
+   </div>
+   </div>
+
+   <div class="col-sm-4">
+
+   </div>
+   
+   
+
+   
+   </div>
+
+
+   
+    
+</body>
+</html>

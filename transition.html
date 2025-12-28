@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+
+        }
+#id1{
+    background-color: red;
+    height: 300px;
+    width: 400px;
+    margin: 10px;
+    padding: 10px;
+
+}
+
+#id1:hover{
+    /* transform: translate(0px, 50px); */
+    transform: translateZ(20px);
+    transition: 1s;
+
+}
+
+#id2{
+    background-color: rgb(81, 255, 0);
+    height: 300px;
+    width: 400px;
+      margin: 10px;
+    padding: 10px;
+}
+
+
+#id2:hover{
+    transform: rotate(320deg);
+    transition: 2s;
+
+    /* transform: rotateX(120deg); */
+    /* transform: rotateY(180deg) rotatex(120deg) rotateZ(50deg); */
+    transition-delay: 5sec;
+    
+}
+
+#id3{
+    background-color: rgb(218, 198, 41);
+    height: 300px;
+    width: 400px;
+      margin: 10px;
+    padding: 10px;
+}
+
+
+#id3:hover{
+    /* background-image: url(./Images/banking.jpg);
+    background-size: cover; */
+    /* transform: scale(0.5); */
+    /* transform: scaleX(5); */
+    transform: scale3d(2, 4, 1);
+    /* transform: scaleZ(4); */
+    transition: 2s;
+}
+
+#id4{
+    background-color: rgb(13, 144, 176);
+    height: 300px;
+    width: 400px;  
+    margin: 10px;
+    padding: 10px;
+
+}
+
+
+#id4:hover{
+/* transform: skew(30deg , 10deg); */
+transform: skewY(180deg);
+transition: 2s;
+}
+
+#id5{
+    background-color: rgb(173, 12, 167);
+    height: 300px;
+    width: 400px;
+      margin: 10px;
+    padding: 10px;
+    /* transition: cubic-bezier(0.59, 1.7, 0.2, 2.5); */
+}
+
+
+#id5:hover{
+   height: 100px;
+    width: 200px;
+
+/* transition: cubic-bezier(0.59, 1.7, 0.2, 2.5); */
+transition: cubic-bezier(1, 1.7);
+transition: width 1s, height 3s;
+transition: 10s;
+}
+
+#id6{
+   
+ background-color: rgb(72, 33, 199);
+    height: 300px;
+    width: 400px;
+  margin: 10px;
+    padding: 10px;
+    transform: rotate(120deg 180deg);
+}
+
+
+#id6:hover{
+    transform: scale(100);
+    transition: 2s;
+
+}
+
+
+  
+   
+#id7{ background-color: rgb(210, 138, 37);
+    height: 300px;
+    width: 400px;
+  margin: 10px;
+    padding: 10px;}
+
+    
+#id7:hover{
+
+}
+
+img:hover{
+transform: skew(120deg, 180deg);
+transition: 2s;
+}
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="id1">
+
+        </div>
+        <div id="id2"></div>
+        <div id="id3"></div>
+        <div id="id4"></div>
+        <div id="id5"></div>
+        <div id="id6"></div>
+        <div id="id7"></div>
+
+
+    </div>
+
+    <img src="./Images/swing.jpg" alt="" height="200px" width="200px" style="margin: 50px; padding: 50px";>
+</body>
+</html>

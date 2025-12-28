@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            border: 2px solid black;
+            height: 100vh;
+            width: 50vw;
+           
+        }
+
+        .class{
+            height: 100px;
+            width: 200px;
+             position: relative;
+             background-color: antiquewhite;
+             animation: abcd 1s infinite;
+             animation-timing-function: ;
+            /* transition: 10s; */
+            transform: rotate(360deg);
+
+        }
+
+        @keyframes abcd{
+          0% {
+
+          }
+
+          20%{top: 0px;
+            left: 0px;
+        }
+          25%{
+            top: 500px;
+            left: 0;
+          }
+
+          50%{
+              top: 500px;
+            left: 400px;
+            background-color: blueviolet;
+            border-radius: 50%;
+
+          }
+
+          75%{
+               /* top: 0px;
+            left: 500px;
+            bottom: 500px; */
+
+               top: 0px;
+            left: 400px;
+            background-color: rgb(43, 95, 226);
+            border-radius: 50%;
+            
+          }
+          100%{
+                top: 0px;
+            left: 0px;
+            background-color: rgb(222, 119, 46);
+            border-radius: 50%;
+           
+          }
+        }
+
+        .container2{
+               border: 2px solid black;
+            height: 200px;
+            width: 550px;
+            background-image: url(./Images/bank_1.png);
+            position: relative;
+            
+            
+        }
+
+        .over{
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-color: aliceblue;
+            text-align: center;
+            opacity: 0.4;
+            transition: 3s ease;
+            top: -100px;
+        }
+
+        .container2:hover .over{
+        top: 0;
+        }
+
+        
+    </style>
+</head>
+<body>
+   <!-- <div class="container">
+    <div class="class" >
+        <img src="./Images/snake.jpg" alt="" height="200px" width="300px">
+
+
+    </div>
+   </div>  -->
+
+   <div class="container2">
+    <div class="over">Siddhi
+
+    </div>
+   </div>
+</body>
+</html>

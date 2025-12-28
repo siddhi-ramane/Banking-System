@@ -1,0 +1,440 @@
+
+.navbar1{
+    background-color: #003366;
+    font-size: 1rem;   
+   
+    display: flex;
+    gap: 0rem;
+    /* position: fixed; */
+  
+   
+}
+
+.heading{
+  display: flex;
+  justify-content: center;
+ background-color:  #b8870be8 ;
+ 
+}
+.inner-div{
+  width: 100%;
+}
+
+
+.heading> p{
+  
+  margin-bottom: 0 !important;
+  text-shadow:  1px 1px 2px #000;
+  text-transform: capitalize;
+   background: linear-gradient(
+    45deg,
+    #b8860b,
+    #ffd700,
+ 
+    #ffd700,
+    #b8860b
+  );
+  font-weight: 600;
+  animation: blink 1.5s ease infinite ;
+}
+@keyframes blink{
+
+  0%{
+    opacity: 1;
+
+  }
+
+  50%{
+    opacity: 0;
+  }
+
+  100%{
+    opacity: 1;
+  }
+
+
+}
+
+
+
+.inline{
+  display: flex;
+  justify-content: start;
+  /* justify-content: space-evenly;
+  min-width: 5px; */
+  gap: 4.5em;
+ 
+  position: absolute;
+  top: 72px;
+ 
+
+}
+
+.flashmemo{
+  height: 50%;
+  width: 5px;
+  background-color: rgba(250, 250, 249, 1);
+  animation: flashline 4s ease-in-out infinite;
+}
+
+
+@keyframes flashline {
+  0%{
+    transform: translateX(0);
+    opacity: 1  ;
+  }
+
+  50%{
+     transform: translateX(100);
+    opacity: 0;
+  }
+  100%{
+    transform: (0);
+    opacity: 1;
+  }
+}
+
+
+
+
+
+
+.upperdiv{
+  display: flex;
+  justify-content: end;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  
+
+ 
+}
+
+.nav2> .login-btn{
+  width: 100px;
+  border: 1px solid grey;
+  border-radius: 10px 10px 10px 10px;
+}
+
+.tworow{
+ 
+  align-items: center;
+  flex-direction: column;
+  /* display: inline-block; */
+  width: 100%;
+  gap: 0px;
+
+   
+}
+
+.tworow input{
+  width: 10rem;
+  display: flex;
+  /* align-content: end; */
+  justify-self: end !important;
+
+ 
+}
+.inline> a{
+text-decoration: none !important;
+}
+
+
+
+.intr{
+  width: 100%;
+}
+
+.intro ol{
+list-style: none;
+}
+
+.tworow button{
+  width: 2em;
+   display: inline  ;
+}
+
+.nav2{
+  color: white;
+  /* display: flex;
+  justify-content: space-between; */
+  list-style: none;
+  font-size: 17px;
+  
+
+}
+
+
+
+@media (max-width:769px){
+  .inline{
+    display: none;
+  }
+}
+
+
+
+
+
+
+
+/* Default: hamburger visible */
+.hamburger {
+  display: block;
+  display: flex;
+
+}
+
+
+/* Desktop: hide hamburger */
+@media screen and (min-width: 769px) {
+  .hamburger {
+    display: none !important; 
+  
+  }
+}
+
+.heading{
+
+  background-color: rgba(250, 250, 249, 0s); 
+  backdrop-filter: blur(2px);
+
+}
+
+.heading p{
+  color: black;
+  
+}
+
+
+
+
+
+
+
+/* .inline{
+    display: flex;
+    justify-content: enp
+    display: inline-block
+  
+    
+}
+
+.hamburger{
+    display: block;
+}
+
+
+.nav2{
+   
+      margin: 20px;
+      padding: 5px;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      display: inline-block; */
+
+
+
+/* .hamburger{
+    display: none;
+} */
+
+            /*
+ * Made by Erik Terwan
+ * 24th of November 2015
+ * MIT License
+ *
+ *
+ * If you are thinking of using this in
+ * production code, beware of the browser
+ * prefixes.
+ */
+
+body
+{
+  margin: 0;
+  padding: 0;
+  
+  /* make it look decent enough */
+  background: #232323;
+  color: #cdcdcd;
+  font-family: "Avenir Next", "Avenir", sans-serif;
+}
+
+main {
+  width: calc(100% - 240px);
+  max-width: 680px;
+  margin: 100px auto;
+}
+
+p {
+  font-size: 18px;
+  line-height: 28px;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+/* Menu code starts here */
+
+#menuToggle
+{
+  display: block;
+  /* You can also use relative/absolute here if you want to stay on the top */
+  position: fixed;
+  top: 50px;
+  left: 50px;
+  
+  
+  
+  z-index: 1;
+  
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+#menuToggle a
+{
+  text-decoration: none;
+  color: #232323;
+  
+  transition: color 0.3s ease;
+}
+
+#menuToggle a:hover
+{
+  color: tomato;
+}
+
+
+#menuToggle input
+{
+  display: block;
+  width: 40px;
+  height: 32px;
+  position: absolute;
+  top: -7px;
+  display: flex;
+  justify-content: end;
+  
+  
+  cursor: pointer;
+  
+  opacity: 0; /* hide this */
+  z-index: 2; /* and place it over the hamburger */
+  
+  -webkit-touch-callout: none
+}
+
+/*
+ * Just a quick hamburger
+ */
+#menuToggle span
+{
+  display: block;
+  width: 33px;
+  height: 4px;
+  margin-bottom: 5px;
+  position: relative;
+  
+  background: #cdcdcd;
+  border-radius: 3px;
+  
+  z-index: 1;
+  
+  transform-origin: 4px 0px;
+  
+  transition: transform 0.5s cubic-bezier(0.77,0.2,0.05,1.0),
+              background 0.5s cubic-bezier(0.77,0.2,0.05,1.0),
+              opacity 0.55s ease;
+}
+
+#menuToggle span:first-child
+{
+  transform-origin: 0% 0%;
+}
+
+#menuToggle span:nth-last-child(2)
+{
+  transform-origin: 0% 100%;
+}
+
+/* 
+ * Transform all the slices of hamburger
+ * into a crossmark.
+ */
+#menuToggle input:checked ~ span
+{
+  opacity: 1;
+  transform: rotate(45deg) translate(-2px, -1px);
+  background: #232323;
+}
+
+/*
+ * But let's hide the middle one.
+ */
+#menuToggle input:checked ~ span:nth-last-child(3)
+{
+  opacity: 0;
+  transform: rotate(0deg) scale(0.2, 0.2);
+}
+
+/*
+ * Ohyeah and the last one should go the other direction
+ */
+#menuToggle input:checked ~ span:nth-last-child(2)
+{
+  transform: rotate(-45deg) translate(0, -1px);
+}
+
+/*
+ * Make this absolute positioned
+ * at the top left of the screen
+ */
+#menu
+{
+  position: absolute;
+  max-width: 300px;
+  width: 100vw;
+  max-height: 100vh;
+  margin: -100px  0  0 -50px ;
+  padding: 50px;
+  padding-top: 125px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  background: #ededed;
+  list-style-type: none;
+  -webkit-font-smoothing: antialiased;
+  /* to stop flickering of text in safari */
+  
+  transform-origin: 0% 0%;
+  transform: translate(-100%, 0);
+  
+  transition: transform 0.5s cubic-bezier(0.77,0.2,0.05,1.0);
+}
+
+#menu li
+{
+  padding: 10px 0;
+  font-size: 22px;
+}
+
+#menu li label
+{
+  cursor: pointer;
+}
+
+/*
+ * And let's slide it in from the left
+ */
+#menuToggle input:checked ~ ul
+{
+  transform: none;
+}
+
+
+/* About Us */
+
+     

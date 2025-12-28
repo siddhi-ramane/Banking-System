@@ -1,0 +1,372 @@
+.products{
+    background: #1414141a;
+  
+    
+    height: auto;
+}
+
+body{
+    font-family:pop
+}
+
+
+.intro{
+    height: auto;
+    /* width: calc(100vw -15px); */
+    width: 100%;
+    background-color: rgba(190, 210, 214, 0.25);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    
+}
+
+/* .intro p h1{
+    width: 30vw ;
+    justify-items: end;
+} */
+
+.headingpara p, h2, ol{
+    margin: 1rem 2rem;
+    padding: 10px;
+
+}
+
+.whychooseus h3, span{
+ margin: 2rem;
+}
+
+.whychooseus ol{
+    display: flex;
+    gap: 4rem;
+  
+}
+
+.whychooseus> .yo{
+    font-weight: 900;
+}
+
+.whychooseus button{
+    display: flex;
+    justify-self: center;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color: rgb(168, 6, 6);
+    width: 7em;
+}
+.text{
+   
+    margin: 0 !important;
+    padding: 0;
+    color: white;
+    
+}
+
+.products{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+
+    
+}
+
+.products .row{
+    width: 100% ;
+    margin: 5rem;
+   
+}
+
+.row .buttons{
+    margin: 1em;
+    /* background-color: rgba(red, green, blue, alpha); */
+    background-color:  rgba(255, 220, 92, 0.2);
+    border-radius: 5%;
+    padding: 0.5em;
+    font-weight: 600;
+    box-shadow: 0 5px 10px rgba(108, 115, 6, 0.3);
+
+}
+
+.row .button{
+    display: grid;
+    grid-template-columns: 1fr 1fr  1fr ;
+}
+
+
+
+
+
+
+.open-box> .box{
+    border: 2px solid gray;
+    border-radius: 1em;
+    display: inline-block;
+    margin: 10rem;
+    font-weight: 900px;
+    width: fit-content;
+    padding: 6px
+    
+    
+    
+}
+
+.account> .row{
+    width: 100%;
+}
+
+
+
+.loan-div> ol{
+list-style: none;
+display: flex;
+justify-content: space-evenly;
+margin-top: 5rem;
+
+}
+
+
+.loan-div> .all-services{
+    border-radius: 50%;
+}
+
+
+
+.icon> svg{
+   
+    border-radius: 50%;
+}
+
+.services{
+background-color: rgba(2, 55, 107, 0.28);
+border-radius: 2em;
+box-shadow: 10px 20px 10px black;
+
+}
+
+.loanss {
+    background-color: rgba(190, 210, 214, 0.2);
+    
+    
+}
+
+.loanss> h1{
+    display: flex;
+     justify-self: center;
+     
+     
+}
+
+.card-group{
+    gap: 1em;
+    justify-content: center ;
+    
+}
+
+.carousal{
+    justify-content: center;
+}
+
+/* table tr, td, th, thead{
+    border: 1px solid black;
+    border
+} */
+
+
+table {
+
+  padding: 5px;
+}
+
+.tablerow{
+    background-color: rgba(141, 136 , 112, 0.5);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+ 
+    
+}
+
+th, td {
+   
+  padding: 15px;
+  text-align: center;
+}
+
+table thead{
+    text-align: center;
+}
+
+.forms{
+    border: 1px black;
+}
+
+.formss form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 62px;
+    padding: 44px;
+    font-size: medium;
+}
+
+.aboutuspage{
+    display: flex;
+  justify-content: center;
+    border-radius: 12px;
+}
+
+.threelist{
+    list-style: none;
+    display: flex;
+   flex-direction: row;
+   gap: 5em;
+   justify-content: center;
+     background-color: white;
+     width: 50%;
+}
+
+.abtus> ol{
+    list-style: none;
+    line-height: 2em;
+      font-family: "Avenir Next", "Avenir", sans-serif;
+}
+
+
+.whoweare{
+    display: flex;
+    justify-content: center;
+}
+
+.whoweare> h1{
+    text-align: center;
+}
+
+
+.abtus{
+    background-color: #bdbdbd52;
+    width: 100%;
+   
+}
+
+.abtus> img{
+    outline: transparent;
+}
+
+.abtus > h1, .whoweare{
+    padding: 2em;
+}
+
+.abtus> .row{
+    padding: 1em;
+    width: 100%;
+}
+
+.fullfullform{
+    width: 100%;
+}
+
+.row> .fullform{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.fullfullform{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.fullform> dl{
+    padding: 1em;
+    font-size: x-large;
+    line-height: 2em;
+}
+
+
+.fullform> dl .bold> strong{
+    color: #A97142;
+}
+
+.aim{
+   padding: 1rem !important;
+   text-align: justify;
+}
+
+.tatus> p {
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: x-large;
+padding: 2em;
+    
+}
+
+.padding{
+    padding: 5rem;
+}
+
+.tatus{
+    width: 100%;
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    
+
+}
+
+.Produtsul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 5rem;
+    justify-content: center;
+}
+
+.inner{
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+
+.img > img {
+    display: flex;
+ justify-content: center;
+}
+
+
+.logoimg > img{
+    display: flex;
+    justify-content: center;
+}
+
+
+.tablesus{
+   display: flex;
+   flex-direction: column;
+   /* gap: 5rem; */
+   margin: 5rem;
+  width: 100%;
+  justify-content: center;
+  
+ 
+    
+}
+.tablesus table{
+     border-radius: 5rem;
+}
+
+.commondiv{
+background-color: rgba(2, 55, 107, 0.28);
+height: auto;
+border: 1px solid black;
+gap: 5rem;
+}
+
+
+a{
+    text-decoration: none;
+}

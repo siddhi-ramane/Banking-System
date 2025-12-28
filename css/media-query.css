@@ -1,0 +1,39 @@
+
+@media (max-width:360px){
+    .bankimg{
+        height: 400px;
+        width: 350px;
+        margin-bottom: -2px;
+    }
+}
+
+
+/* @media (max-width:360px){
+    .intro {
+        display: grid;
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+}
+
+@media (min-width:361px) and (max-width:480px){
+    .intro {
+        display: grid;
+        grid-template-columns: ( 1fr);
+        height: 200%;
+        width: 100vw;
+        gap: 0;
+    }
+
+     .bankimg{
+        height: 300px;
+        width: 100%;
+        margin-bottom: -2px;
+    }
+} */
+
+
+
+
+
+
